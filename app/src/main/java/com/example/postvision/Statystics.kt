@@ -173,6 +173,16 @@ fun WrapperStatystics() {
                         )) {
 
                         }
+
+                    Card(modifier = Modifier
+                        .fillMaxWidth()
+                        .height(270.dp)
+                        .padding(top = 13.dp),
+                        colors = CardDefaults.cardColors(
+                            containerColor = MaterialTheme.colorScheme.background
+                        )) {
+
+                    }
                 }
 
             }
