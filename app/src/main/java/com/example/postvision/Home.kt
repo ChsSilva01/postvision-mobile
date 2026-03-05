@@ -113,7 +113,7 @@ fun WrapperHome(
 
                 Column(modifier = Modifier.padding(top = 23.dp)){
                     Card(modifier = Modifier
-                        .fillMaxWidth() // CORRIGIDO: Usando fillMaxWidth
+                        .fillMaxWidth()
                         .height(222.dp),
                         colors = CardDefaults.cardColors(
                             containerColor = MaterialTheme.colorScheme.background,
